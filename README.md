@@ -1,4 +1,4 @@
-# Task2
+# Task2  (LESS CONFUSING TO READ IN CODE)
 This is how my program works. 
 
 First, it creates the variable total_seconds and sets it as 0 so we can add the numbers to it, and it creates the dictionary artists.
